@@ -8,11 +8,13 @@
 | Slug | `auto-invisible` (slug `autoinvisible` занят) |
 | Project ID | `PzhLD7Ku` |
 | URL | https://modrinth.com/mod/auto-invisible |
-| Статус | draft (заявка на публикацию отправлена) |
+| Статус | processing (отправлен на проверку, `in_review=true`) |
 | Тип | mod, Fabric, client-only |
 | Категории | utility + game-mechanics |
 | Лицензия | MIT |
 | Иконка | 512×512 PNG |
+| Обложка | `modrinth/cover.png` 1280×720, featured в галерее |
+| Язык | сводка и описание — английский первым, русский ниже |
 | Исходники | https://github.com/funpaykartoxa-cpu/AutoInvisible |
 | Issues | https://github.com/funpaykartoxa-cpu/AutoInvisible/issues |
 
@@ -46,4 +48,9 @@
 - [x] Сборка `clean build` успешна для всех трёх версий
 - [x] GitHub-репозиторий public с README, LICENSE и .gitignore
 - [x] В проекте Modrinth указаны Source и Issues
-- [ ] Публичная страница откроется после одобрения модерацией (статус draft)
+- [x] Сводка на английском (требование модерации)
+- [x] Описание: английский перевод первым, русский ниже
+- [x] Обложка 1280×720 загружена как featured
+- [x] Маркировка контента проверена (AI content: code/assets/text)
+- [x] Проект отправлен на проверку (`in_review=true`, статус processing)
+- [ ] Публичная страница откроется после одобрения модерацией
