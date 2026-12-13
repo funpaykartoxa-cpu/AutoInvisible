@@ -18,15 +18,16 @@
 | Исходники | https://github.com/funpaykartoxa-cpu/AutoInvisible |
 | Issues | https://github.com/funpaykartoxa-cpu/AutoInvisible/issues |
 
-## Версии 1.0.0
+## Версии 1.0.1
 
 | Minecraft | Version ID | Файл |
 |---|---|---|
-| 1.21.4 | `qYrDo8pk` | `autoinvisible-1.0.0.jar` (4 367 B) |
-| 1.21.11 | `rULuR9XQ` | `autoinvisible-1.0.0.jar` (4 376 B) |
-| 26.3 | `kD5VGfWH` | `autoinvisible-1.0.0.jar` (4 464 B) |
+| 1.21.4 | `DF8NqjIg` | `autoinvisible-1.0.1.jar` (6.2 KB) |
+| 1.21.11 | `M2o1Xvwg` | `autoinvisible-1.0.1.jar` (6.1 KB) |
+| 26.3 | `6fFxw6WE` | `autoinvisible-1.0.1.jar` (6.2 KB) |
 
 Среда всех версий — `client_only`, тип — release, зависимость — Fabric API (`required`, проект `P7dR8mSH`).
+Changelog: `modrinth/changelog-1.0.1.md`. Версии 1.0.0 удалены (в них был баг с мгновенным отпусканием кнопки питья).
 
 ## Обновление версии
 
@@ -53,4 +54,5 @@
 - [x] Обложка 1280×720 загружена как featured
 - [x] Маркировка контента проверена (AI content: code/assets/text)
 - [x] Проект отправлен на проверку (`in_review=true`, статус processing)
+- [x] Версии обновлены до 1.0.1 (удержание кнопки питья + toggle-кнопка)
 - [ ] Публичная страница откроется после одобрения модерацией

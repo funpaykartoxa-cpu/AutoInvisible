@@ -1,0 +1,6 @@
+{
+  "category.autoinvisible": "AutoInvisible",
+  "key.autoinvisible.toggle": "Toggle AutoInvisible",
+  "message.autoinvisible.enabled": "AutoInvisible enabled",
+  "message.autoinvisible.disabled": "AutoInvisible disabled"
+}

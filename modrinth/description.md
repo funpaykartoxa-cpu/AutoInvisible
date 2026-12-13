@@ -14,6 +14,7 @@ No need to watch a timer mid-fight: as long as a potion is in your hotbar, the m
 - **Stays out of the way** — while the effect lasts longer than 12 seconds, the mod does nothing.
 - **Never interrupts other actions** — it will not start drinking if you are already using an item (food, another potion).
 - **No spamming** — a 3-second pause after each attempt.
+- **Toggle keybind** — assign one under `Options → Controls → AutoInvisible` (unbound by default). Press it to enable or disable the mod; the state is shown in the action bar.
 
 ## How it works
 
@@ -44,7 +45,7 @@ Download the jar that matches your game version.
 
 1. Install **Fabric Loader** for your Minecraft version.
 2. Download **Fabric API** and put it in the `mods` folder.
-3. Put `autoinvisible-1.0.0.jar` into `.minecraft/mods`.
+3. Put `autoinvisible-1.0.1.jar` into `.minecraft/mods`.
 4. Launch the game and place an invisibility potion in your hotbar.
 
 The mod is client-side — you do not need to install it on the server.
@@ -86,6 +87,7 @@ Automatic item use may violate the rules of some servers. Use the mod at your ow
 - **Не мешает** — пока эффект длится дольше 12 секунд, мод ничего не трогает.
 - **Не прерывает другие действия** — не начинает питьё, если вы уже используете предмет (еда, другое зелье).
 - **Без спама** — после попытки пауза 3 секунды.
+- **Кнопка включения/выключения** — назначается в `Настройки → Управление → AutoInvisible` (по умолчанию не назначена). Состояние показывается над хотбаром.
 
 ### Как это работает
 
@@ -114,7 +116,7 @@ Automatic item use may violate the rules of some servers. Use the mod at your ow
 
 1. Установите **Fabric Loader** для нужной версии Minecraft.
 2. Скачайте **Fabric API** и положите его в папку `mods`.
-3. Положите `autoinvisible-1.0.0.jar` в `.minecraft/mods`.
+3. Положите `autoinvisible-1.0.1.jar` в `.minecraft/mods`.
 4. Запустите игру и положите зелье невидимости в хотбар.
 
 ### Дисклеймер
